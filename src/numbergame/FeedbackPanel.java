@@ -88,7 +88,7 @@ public class FeedbackPanel extends JPanel {
 
         JScrollPane scrollPane = new JScrollPane(guessHistoryArea);
         scrollPane.setBorder(BorderFactory.createLineBorder(Utils.COLOR_BORDER, 1, true));
-        scrollPane.setPreferredSize(new Dimension(0, 85));
+        scrollPane.setPreferredSize(new Dimension(0, 150));
 
         historyCard.add(historyTitle, BorderLayout.NORTH);
         historyCard.add(scrollPane, BorderLayout.CENTER);
